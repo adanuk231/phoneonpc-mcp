@@ -7,14 +7,14 @@
   "long_description": "Connect Claude Desktop, Claude Code, Cursor, Codex, and Antigravity to real physical iPhones, iPads, and Android phones directly from Windows 10/11. PhoneOnPC pairs local 60 fps AirPlay/Miracast mirroring with ~200ms Bilingual ACR UI-to-pixel vision and native Bluetooth LE HID touch/keyboard control.",
   "author": {
     "name": "Adar Anaki (STARDAR)",
-    "url": "https://deskmirror.stardar.io/about"
+    "url": "https://phoneonpc.com/about"
   },
   "repository": {
     "type": "git",
     "url": "https://github.com/adanuk231/phoneonpc-mcp"
   },
-  "homepage": "https://deskmirror.stardar.io/mobile-mcp",
-  "documentation": "https://deskmirror.stardar.io/llms-full.txt",
+  "homepage": "https://phoneonpc.com/mobile-mcp",
+  "documentation": "https://phoneonpc.com/llms-full.txt",
   "support": "https://github.com/adanuk231/phoneonpc-mcp/issues",
   "license": "MIT",
   "compatibility": {

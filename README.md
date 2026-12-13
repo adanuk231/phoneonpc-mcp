@@ -1,8 +1,8 @@
 # PhoneOnPC MCP (iPhone Desk MCP) - The First Real iPhone & Android MCP Server on Windows
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Platform: Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6.svg)](https://deskmirror.stardar.io/download)
-[![MCP Tools: 37](https://img.shields.io/badge/MCP%20Tools-37-0558EE.svg)](https://deskmirror.stardar.io/mobile-mcp)
+[![Platform: Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6.svg)](https://phoneonpc.com/download)
+[![MCP Tools: 37](https://img.shields.io/badge/MCP%20Tools-37-0558EE.svg)](https://phoneonpc.com/mobile-mcp)
 [![Add to Cursor](https://img.shields.io/badge/Cursor-1--Click%20Install-000000.svg)](cursor://anysphere.cursor-deeplink/mcp/install?name=phoneonpc&config=eyJ1cmwiOiJodHRwOi8vMTI3LjAuMC4xOjg3NzIvbWNwIn0%3D)
 [![Add to VS Code](https://img.shields.io/badge/VS%20Code-1--Click%20Install-007ACC.svg)](https://vscode.dev/redirect/mcp/install?name=phoneonpc&config=eyJ0eXBlIjoiaHR0cCIsInVybCI6Imh0dHA6Ly8xMjcuMC4wLjE6ODc3Mi9tY3AifQ%3D%3D)
 
@@ -28,7 +28,7 @@ Install the signed **`phoneonpc`** card inside **Mations Store** (`mations.ai/mc
    ```powershell
    winget install --id 9P6DG3JXCDGW --source msstore --accept-package-agreements --accept-source-agreements
    ```
-   Or open Microsoft Store directly: [`ms-windows-store://pdp/?productid=9P6DG3JXCDGW`](https://apps.microsoft.com/detail/9P6DG3JXCDGW) | Direct `.exe` (v1.0.8): [deskmirror.stardar.io/download](https://deskmirror.stardar.io/download)
+   Or open Microsoft Store directly: [`ms-windows-store://pdp/?productid=9P6DG3JXCDGW`](https://apps.microsoft.com/detail/9P6DG3JXCDGW) | Direct `.exe` (v1.0.8): [phoneonpc.com/download](https://phoneonpc.com/download)
 
 2. **Pair your phone once** (iPhone: 1-plug AirPlay + BLE HID; Android: wireless Smart View/Miracast Consumer Mode or USB ADB) and enable **Settings > AI > Local MCP Server**.
 
@@ -65,7 +65,7 @@ Install the signed **`phoneonpc`** card inside **Mations Store** (`mations.ai/mc
    ```bash
    codex mcp add phoneonpc -- "%LOCALAPPDATA%\Programs\iPhone Desk\iPhoneDesk.exe" --mcp
    ```
-   *(For AI agents installing automatically, see [llms-install.md](llms-install.md) or [https://deskmirror.stardar.io/llms-full.txt](https://deskmirror.stardar.io/llms-full.txt).)*
+   *(For AI agents installing automatically, see [llms-install.md](llms-install.md) or [https://phoneonpc.com/llms-full.txt](https://phoneonpc.com/llms-full.txt).)*
 
 ---
 
@@ -79,7 +79,7 @@ Install the signed **`phoneonpc`** card inside **Mations Store** (`mations.ai/mc
 | **Remote Anywhere (Powered by Mations)** | Local LAN / preview | **Unlimited remote live screen, control & Claude/ChatGPT Web MCP from anywhere** |
 | **Unattended Automation & Gesture Packs** | Local Gesture Studio NLE + local presets | Cloud preset sync + Mations Wake-on-Event scheduled runs |
 
-> One unified Pro account works across both [deskmirror.stardar.io/billing](https://deskmirror.stardar.io/billing) and **Mations Store** (verified email sync via `pay-hub`).
+> One unified Pro account works across both [phoneonpc.com/billing](https://phoneonpc.com/billing) and **Mations Store** (verified email sync via `pay-hub`).
 
 ---
 
@@ -121,10 +121,10 @@ PRs adding QA test flows, map navigation gestures, and app macros are welcome!
 
 ## Links
 
-- Website & 37-Tool MCP Docs: [https://deskmirror.stardar.io/mobile-mcp](https://deskmirror.stardar.io/mobile-mcp)
-- Direct Windows Installer (v1.0.8): [https://deskmirror.stardar.io/download](https://deskmirror.stardar.io/download)
-- MCP Server Card (SEP-1649): [https://deskmirror.stardar.io/.well-known/mcp/server-card.json](https://deskmirror.stardar.io/.well-known/mcp/server-card.json)
-- LLM Docs (`llms.txt` / `llms-full.txt`): [https://deskmirror.stardar.io/llms.txt](https://deskmirror.stardar.io/llms.txt)
-- Privacy Policy: [https://deskmirror.stardar.io/privacy](https://deskmirror.stardar.io/privacy)
+- Website & 37-Tool MCP Docs: [https://phoneonpc.com/mobile-mcp](https://phoneonpc.com/mobile-mcp)
+- Direct Windows Installer (v1.0.8): [https://phoneonpc.com/download](https://phoneonpc.com/download)
+- MCP Server Card (SEP-1649): [https://phoneonpc.com/.well-known/mcp/server-card.json](https://phoneonpc.com/.well-known/mcp/server-card.json)
+- LLM Docs (`llms.txt` / `llms-full.txt`): [https://phoneonpc.com/llms.txt](https://phoneonpc.com/llms.txt)
+- Privacy Policy: [https://phoneonpc.com/privacy](https://phoneonpc.com/privacy)
 - Microsoft Store: [https://apps.microsoft.com/detail/9P6DG3JXCDGW](https://apps.microsoft.com/detail/9P6DG3JXCDGW)
 - Mations Remote MCP: [https://mations.ai/mcp](https://mations.ai/mcp)

@@ -1,13 +1,13 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.stardar.deskmirror/phoneonpc",
+  "name": "com.phoneonpc/phoneonpc",
   "title": "PhoneOnPC (iPhone Desk MCP)",
   "description": "Control real iPhones, iPads & Android from Windows. 37 MCP tools for screens, taps & apps.",
-  "websiteUrl": "https://deskmirror.stardar.io/mobile-mcp",
+  "websiteUrl": "https://phoneonpc.com/mobile-mcp",
   "version": "1.0.8",
   "icons": [
     {
-      "src": "https://deskmirror.stardar.io/icon-dark.png",
+      "src": "https://phoneonpc.com/icon-dark.png",
       "mimeType": "image/png",
       "sizes": [
         "512x512"

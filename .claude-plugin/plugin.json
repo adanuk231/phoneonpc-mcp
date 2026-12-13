@@ -1,0 +1,10 @@
+{
+  "name": "phoneonpc",
+  "version": "1.0.6",
+  "description": "Control real iPhone, iPad, and Android phones from Claude on Windows via 34+ local Mobile MCP tools (~200ms bilingual ACR vision, tap, swipe, Typex typing, Gesture Studio NLE, no Mac or jailbreak). Free forever for 1 local phone.",
+  "author": { "name": "Adar Anaki", "email": "adar@anaki.co.il" },
+  "homepage": "https://phoneonpc.com/mobile-mcp",
+  "repository": "https://github.com/adanuk231/phoneonpc-mcp",
+  "license": "MIT",
+  "keywords": ["mobile-mcp", "iphone-mcp", "android-mcp", "claude-mcp", "phoneonpc", "windows", "airplay", "scrcpy", "mations"]
+}

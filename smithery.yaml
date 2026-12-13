@@ -1,0 +1,24 @@
+# Smithery.ai MCP Server Configuration for PhoneOnPC (iPhone Desk MCP)
+# Connects to local PhoneOnPC Desktop (127.0.0.1:8772/mcp) on Windows 10/11
+# or Remote Anywhere via Mations Cloud Door (https://mations.ai/mcp).
+startCommand:
+  type: http
+  configSchema:
+    type: object
+    properties:
+      endpointUrl:
+        type: string
+        title: PhoneOnPC MCP Endpoint URL
+        description: Local Streamable HTTP endpoint (http://127.0.0.1:8772/mcp) or Mations Remote URL (https://mations.ai/mcp).
+        default: http://127.0.0.1:8772/mcp
+      bearerToken:
+        type: string
+        title: Optional Bearer Token
+        description: Optional Settings.McpToken if you enabled token authentication in PhoneOnPC Settings.
+  commandFunction: |-
+    (config) => ({
+      url: config.endpointUrl || "http://127.0.0.1:8772/mcp",
+      headers: config.bearerToken ? { Authorization: `Bearer ${config.bearerToken}` } : {}
+    })
+  exampleConfig:
+    endpointUrl: http://127.0.0.1:8772/mcp

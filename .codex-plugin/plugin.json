@@ -1,0 +1,20 @@
+{
+  "name": "phoneonpc",
+  "version": "1.0.6",
+  "description": "PhoneOnPC Mobile MCP for Windows: control real iPhone, iPad, and Android phones via 34+ MCP tools (~200ms bilingual ACR UI-to-px, tap, swipe, Typex typing, Shared Clip Tray, and Gesture Studio NLE).",
+  "author": { "name": "Adar Anaki", "email": "adar@anaki.co.il" },
+  "homepage": "https://phoneonpc.com/mobile-mcp",
+  "repository": "https://github.com/adanuk231/phoneonpc-mcp",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "extensions": {
+    "com.openai": {
+      "presentation": {
+        "displayName": "PhoneOnPC (iPhone, iPad & Android MCP on Windows)",
+        "category": "Productivity"
+      },
+      "hooks": {}
+    }
+  }
+}

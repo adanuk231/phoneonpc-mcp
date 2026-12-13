@@ -1,0 +1,20 @@
+{
+  "name": "phoneonpc-marketplace",
+  "interface": {
+    "displayName": "PhoneOnPC Mobile MCP for Windows (iPhone, iPad & Android)"
+  },
+  "plugins": [
+    {
+      "name": "phoneonpc",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

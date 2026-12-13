@@ -1,0 +1,18 @@
+{
+  "schema": "phoneonpc.gesture/1",
+  "name": "scroll-feed-human",
+  "description": "Natural eased vertical swipe-up feed scroll with slight human arc and deceleration (420ms).",
+  "durationMs": 420,
+  "coordinates": "normalized",
+  "fingers": [
+    {
+      "id": 1,
+      "points": [
+        { "t": 0, "x": 0.52, "y": 0.76 },
+        { "t": 140, "x": 0.50, "y": 0.54 },
+        { "t": 300, "x": 0.49, "y": 0.33 },
+        { "t": 420, "x": 0.49, "y": 0.25 }
+      ]
+    }
+  ]
+}

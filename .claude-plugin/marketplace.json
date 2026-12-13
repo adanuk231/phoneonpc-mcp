@@ -1,0 +1,11 @@
+{
+  "name": "phoneonpc",
+  "owner": { "name": "Adar Anaki", "email": "adar@anaki.co.il" },
+  "plugins": [
+    {
+      "name": "phoneonpc",
+      "source": "./",
+      "description": "Control real iPhone, iPad & Android phones from Claude on Windows via 34+ local Mobile MCP tools (requires PhoneOnPC: winget install 9P6DG3JXCDGW)."
+    }
+  ]
+}

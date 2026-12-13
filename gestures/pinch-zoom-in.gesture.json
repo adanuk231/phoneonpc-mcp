@@ -1,0 +1,25 @@
+{
+  "schema": "phoneonpc.gesture/1",
+  "name": "pinch-zoom-in",
+  "description": "Smooth 2-finger pinch-to-zoom-in curve centered on screen (600ms, eased).",
+  "durationMs": 600,
+  "coordinates": "normalized",
+  "fingers": [
+    {
+      "id": 1,
+      "points": [
+        { "t": 0, "x": 0.45, "y": 0.50 },
+        { "t": 300, "x": 0.34, "y": 0.44 },
+        { "t": 600, "x": 0.24, "y": 0.38 }
+      ]
+    },
+    {
+      "id": 2,
+      "points": [
+        { "t": 0, "x": 0.55, "y": 0.50 },
+        { "t": 300, "x": 0.66, "y": 0.56 },
+        { "t": 600, "x": 0.76, "y": 0.62 }
+      ]
+    }
+  ]
+}

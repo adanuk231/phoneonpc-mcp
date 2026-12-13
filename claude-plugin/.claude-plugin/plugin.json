@@ -1,0 +1,15 @@
+{
+  "name": "phoneonpc",
+  "version": "1.0.8",
+  "description": "See, tap, type, and automate your real iPhone, iPad, and Android phones from Windows — 37 Mobile MCP tools (~200ms bilingual ACR vision, tap, swipe, Typex 120 WPM typing, Gesture Studio NLE, no Mac or jailbreak).",
+  "author": {
+    "name": "Adar Anaki",
+    "email": "adar@anaki.co.il",
+    "url": "https://phoneonpc.com"
+  },
+  "homepage": "https://phoneonpc.com/mobile-mcp",
+  "privacyPolicyUrl": "https://phoneonpc.com/privacy",
+  "repository": "https://github.com/adanuk231/phoneonpc-mcp",
+  "license": "MIT",
+  "keywords": ["mobile-mcp", "iphone-mcp", "android-mcp", "claude-mcp", "phoneonpc", "windows", "airplay", "mations"]
+}

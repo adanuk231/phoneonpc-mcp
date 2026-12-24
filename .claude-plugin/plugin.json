@@ -1,15 +1,21 @@
 {
   "name": "phoneonpc",
-  "version": "1.0.8",
-  "description": "See, tap, type, and automate your real iPhone, iPad, and Android phones from Windows — 37 Mobile MCP tools (~200ms bilingual ACR vision, tap, swipe, Typex 120 WPM typing, Gesture Studio NLE, no Mac or jailbreak).",
+  "version": "1.0.20",
+  "description": "Local Windows companion bridge for your own Bluetooth-paired iPhone, iPad, and Android devices via PhoneOnPC (127.0.0.1:8772): live screen reading, mobile QA inspection, clipboard sync, and saved Gesture Studio playback with physical-mouse pause.",
   "author": {
     "name": "Adar Anaki",
-    "email": "adar@anaki.co.il",
-    "url": "https://phoneonpc.com"
+    "email": "adar@anaki.co.il"
   },
-  "homepage": "https://phoneonpc.com/mobile-mcp",
-  "privacyPolicyUrl": "https://phoneonpc.com/privacy",
+  "homepage": "https://phoneonpc.com/claude-iphone-mcp",
   "repository": "https://github.com/adanuk231/phoneonpc-mcp",
   "license": "MIT",
-  "keywords": ["mobile-mcp", "iphone-mcp", "android-mcp", "claude-mcp", "phoneonpc", "windows", "airplay", "mations"]
+  "keywords": [
+    "mobile-mcp",
+    "iphone-mcp",
+    "android-mcp",
+    "mobile-qa",
+    "phoneonpc",
+    "windows",
+    "airplay"
+  ]
 }

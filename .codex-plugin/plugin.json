@@ -1,20 +1,29 @@
 {
   "name": "phoneonpc",
-  "version": "1.0.6",
-  "description": "PhoneOnPC Mobile MCP for Windows: control real iPhone, iPad, and Android phones via 34+ MCP tools (~200ms bilingual ACR UI-to-px, tap, swipe, Typex typing, Shared Clip Tray, and Gesture Studio NLE).",
-  "author": { "name": "Adar Anaki", "email": "adar@anaki.co.il" },
-  "homepage": "https://phoneonpc.com/mobile-mcp",
+  "version": "1.0.20",
+  "description": "Connect Codex and ChatGPT to your own iPhone, iPad, and Android devices paired with PhoneOnPC on Windows 10/11 (39 MCP tools for live screen inspection, QA taps, 120 WPM typing, and Gesture Studio).",
+  "author": {
+    "name": "Adar Anaki (STARDAR)",
+    "email": "adar@anaki.co.il"
+  },
+  "homepage": "https://phoneonpc.com/claude-iphone-mcp",
   "repository": "https://github.com/adanuk231/phoneonpc-mcp",
   "license": "MIT",
   "skills": "./skills/",
-  "mcpServers": "./.mcp.json",
+  "mcpServers": "./mcp.json",
   "extensions": {
     "com.openai": {
-      "presentation": {
-        "displayName": "PhoneOnPC (iPhone, iPad & Android MCP on Windows)",
-        "category": "Productivity"
-      },
-      "hooks": {}
+      "interface": {
+        "displayName": "PhoneOnPC",
+        "shortDescription": "Use your real iPhone from PC",
+        "longDescription": "Connect ChatGPT and Codex to your own physical iPhone, iPad, or Android paired with PhoneOnPC on Windows 10/11. Inspect live mobile screens, verify app layouts, copy 2FA codes, and run saved Gesture Studio workflows locally with zero Mac and zero jailbreak.",
+        "developerName": "STARDAR (PhoneOnPC)",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": "Check my connected iPhone screen and help me test my mobile app."
+      }
     }
   }
 }

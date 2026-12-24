@@ -2,9 +2,9 @@
   "manifest_version": "0.3",
   "name": "phoneonpc",
   "display_name": "PhoneOnPC (iPhone Desk MCP)",
-  "version": "1.0.8",
-  "description": "The first real iPhone & Android MCP server on Windows (no Mac, no Xcode, no jailbreak). 37 live tools for screen vision, taps, multi-finger gestures, apps, and 120 WPM typing.",
-  "long_description": "Connect Claude Desktop, Claude Code, Cursor, Codex, and Antigravity to real physical iPhones, iPads, and Android phones directly from Windows 10/11. PhoneOnPC pairs local 60 fps AirPlay/Miracast mirroring with ~200ms Bilingual ACR UI-to-pixel vision and native Bluetooth LE HID touch/keyboard control.",
+  "version": "1.0.20",
+  "description": "The first real iPhone & Android MCP server on Windows (no Mac, no Xcode, no jailbreak). 39 live tools for screen vision, QA taps, multi-finger gestures, apps, and 120 WPM typing.",
+  "long_description": "Connect Claude Desktop, Claude Code, ChatGPT, Cursor, Codex, and Antigravity to your own physical iPhones, iPads, and Android phones directly from Windows 10/11. PhoneOnPC pairs local 60 fps AirPlay/Miracast mirroring with ~200ms Bilingual ACR UI-to-pixel vision and native Bluetooth LE HID touch/keyboard control.",
   "author": {
     "name": "Adar Anaki (STARDAR)",
     "url": "https://phoneonpc.com/about"
@@ -13,7 +13,7 @@
     "type": "git",
     "url": "https://github.com/adanuk231/phoneonpc-mcp"
   },
-  "homepage": "https://phoneonpc.com/mobile-mcp",
+  "homepage": "https://phoneonpc.com/claude-iphone-mcp",
   "documentation": "https://phoneonpc.com/llms-full.txt",
   "support": "https://github.com/adanuk231/phoneonpc-mcp/issues",
   "license": "MIT",
@@ -64,6 +64,7 @@
     "bluetooth-hid",
     "windows",
     "claude",
+    "chatgpt",
     "cursor"
   ]
 }

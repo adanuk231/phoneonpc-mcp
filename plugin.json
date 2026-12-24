@@ -1,12 +1,12 @@
 {
   "name": "phoneonpc",
-  "version": "1.0.8",
-  "description": "The first real iPhone & Android MCP server on Windows (no Mac, no Xcode, no jailbreak): 37 live MCP tools (~200ms bilingual English/Hebrew ACR UI-to-px vision, screenshots, tap, swipe, Typex 120 WPM typing, 32-item Shared Clip Tray, and 1-to-5 finger Gesture Studio NLE). Free forever for 1 local phone; Remote Anywhere powered by Mations.",
+  "version": "1.0.17",
+  "description": "The first real iPhone & Android MCP server on Windows (no Mac, no Xcode, no jailbreak): 39 live MCP tools (~200ms bilingual English/Hebrew ACR UI-to-px vision, screenshots, atomic screen recording, tap, swipe, Typex 120 WPM typing, 32-item Shared Clip Tray, and 1-to-5 finger Gesture Studio NLE). Free forever for 1 local phone; Remote Anywhere powered by Mations.",
   "author": {
     "name": "Adar Anaki",
     "email": "adar@anaki.co.il"
   },
-  "homepage": "https://phoneonpc.com/mobile-mcp",
+  "homepage": "https://phoneonpc.com/claude-iphone-mcp",
   "repository": "https://github.com/adanuk231/phoneonpc-mcp",
   "license": "MIT",
   "skills": "./skills/",

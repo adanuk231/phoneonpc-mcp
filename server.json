@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.phoneonpc/phoneonpc",
   "title": "PhoneOnPC (iPhone Desk MCP)",
-  "description": "Control real iPhones, iPads & Android from Windows. 37 MCP tools for screens, taps & apps.",
-  "websiteUrl": "https://phoneonpc.com/mobile-mcp",
-  "version": "1.0.8",
+  "description": "Control real iPhones, iPads & Android from Windows. 39 MCP tools for screens, taps & apps.",
+  "websiteUrl": "https://phoneonpc.com/claude-iphone-mcp",
+  "version": "1.0.17",
   "icons": [
     {
       "src": "https://phoneonpc.com/icon-dark.png",

@@ -1,4 +1,4 @@
-# PhoneOnPC MCP — Give Claude a Real iPhone & Android on Windows (No Mac, No Xcode, No $99/mo Farm)
+# PhoneOnPC MCP - Give Claude a Real iPhone & Android on Windows (No Mac, No Xcode, No $99/mo Farm)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Live%20(9P6DG3JXCDGW)-0078D6.svg)](https://apps.microsoft.com/detail/9P6DG3JXCDGW)
@@ -6,12 +6,12 @@
 [![Add to Cursor](https://img.shields.io/badge/Cursor-1--Click%20Install-000000.svg)](cursor://anysphere.cursor-deeplink/mcp/install?name=phoneonpc&config=eyJ1cmwiOiJodHRwOi8vMTI3LjAuMC4xOjg3NzIvbWNwIn0%3D)
 [![Add to VS Code](https://img.shields.io/badge/VS%20Code-1--Click%20Install-007ACC.svg)](https://vscode.dev/redirect/mcp/install?name=phoneonpc&config=eyJ0eXBlIjoiaHR0cCIsInVybCI6Imh0dHA6Ly8xMjcuMC4wLjE6ODc3Mi9tY3AifQ%3D%3D)
 
-Let **Claude Code, Claude Desktop, ChatGPT, Cursor, Codex, VS Code Copilot, and Antigravity** see and control your **real physical iPhone, iPad, and Android phones** directly from **Windows 10/11** — using your normal Claude subscription instead of API credits.
+Let **Claude Code, Claude Desktop, ChatGPT, Cursor, Codex, VS Code Copilot, and Antigravity** see and control your **real physical iPhone, iPad, and Android phones** directly from **Windows 10/11** - using your normal Claude subscription instead of API credits.
 
 - **Zero Mac, Zero Xcode, Zero WebDriverAgent, Zero Jailbreak:** Works on stock iOS 16+ over built-in Screen Mirroring + standard Bluetooth pairing (nothing installed on your iPhone).
 - **Works on Android Too:** Wireless Smart View / Miracast + Bluetooth (no Developer Mode required) or optional USB ADB.
 - **90-Second Setup:** Install from Microsoft Store (`9P6DG3JXCDGW`) or [phoneonpc.com/download](https://phoneonpc.com/download), flip one switch, and connect Claude.
-- **Free Forever for 1 Phone ($0) — Up to 8 Phones for $29/yr:** Run a multi-phone desk on your own Windows PC instead of paying $99/month per phone on a cloud phone farm.
+- **Free Forever for 1 Phone ($0) - Up to 8 Phones for $29/yr:** Run a multi-phone desk on your own Windows PC instead of paying $99/month per phone on a cloud phone farm.
 
 Full guide & playbooks: **[phoneonpc.com/claude-iphone-mcp](https://phoneonpc.com/claude-iphone-mcp)** | Pro (up to 8 phones + Remote Claude Web): **[phoneonpc.com/billing](https://phoneonpc.com/billing)**
 
@@ -53,7 +53,7 @@ Pair your iPhone (or Android) once in PhoneOnPC, then enable **Settings > AI Age
 claude mcp add --transport http phoneonpc http://127.0.0.1:8772/mcp
 ```
 
-**Claude Desktop (`claude_desktop_config.json` — stdio):**
+**Claude Desktop (`claude_desktop_config.json` - stdio):**
 ```json
 {
   "mcpServers": {
@@ -95,7 +95,7 @@ agy plugin install https://github.com/adanuk231/phoneonpc-mcp
 2. **Cross-Platform Mobile QA (iPhone + Android):** `"Open our app on both my iPhone and Android windows, walk through signup and checkout on each device, capture screenshots of any UI bugs, and report the diff."`
 3. **Instagram & TikTok Content Prep:** `"Open Instagram on my iPhone, open Drafts, verify caption and tags on the latest reel, and pause right on the final Share screen for my review."`
 4. **Instant 2FA & Receipt Capture:** `"Read the latest verification code from Messages on my iPhone and copy it to my Windows clipboard."`
-5. **Multi-Phone Desk Check (Pro — up to 8 devices):** `"List all connected phones, check active app and status on each device, and run my saved Gesture Studio check across devices 1 to 4."`
+5. **Multi-Phone Desk Check (Pro - up to 8 devices):** `"List all connected phones, check active app and status on each device, and run my saved Gesture Studio check across devices 1 to 4."`
 
 ---
 

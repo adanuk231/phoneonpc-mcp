@@ -8,7 +8,7 @@ For an AI agent asked to connect itself to the user's real iPhone, iPad, or Andr
   ```powershell
   winget install --id 9P6DG3JXCDGW --source msstore --accept-package-agreements --accept-source-agreements
   ```
-  Or via Mations Store (`phoneonpc` card) or `https://phoneonpc.com/download` (v1.0.8).
+  Or via Mations Store (`phoneonpc` card) or `https://phoneonpc.com/download` (v1.0.17).
 
 ## Connect Commands (Pick One)
 

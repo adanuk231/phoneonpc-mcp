@@ -1,5 +1,7 @@
 # PhoneOnPC MCP - Give Claude a Real iPhone & Android on Windows (No Mac, No Xcode, No $99/mo Farm)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-adanuk231-phoneonpc-mcp-8552401b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-adanuk231-phoneonpc-mcp-8552401b)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Live%20(9P6DG3JXCDGW)-0078D6.svg)](https://apps.microsoft.com/detail/9P6DG3JXCDGW)
 [![MCP Tools: 39](https://img.shields.io/badge/MCP%20Tools-39-0558EE.svg)](https://phoneonpc.com/claude-iphone-mcp)

@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "phoneonpc",
   "displayName": "PhoneOnPC (iPhone, iPad & Android on Windows)",
-  "version": "1.0.20",
+  "version": "1.0.23",
   "description": "See and operate your own iPhone, iPad, and Android from Windows 10/11 (no Mac, no Xcode, no jailbreak): 39 local MCP tools for live screen inspection, QA taps, 120 WPM typing, Shared Clip Tray, and Gesture Studio.",
   "logo": "./assets/logo.svg",
   "author": {

@@ -1,6 +1,6 @@
 {
   "name": "phoneonpc",
-  "version": "1.0.20",
+  "version": "1.0.23",
   "description": "Local Windows companion bridge for your own Bluetooth-paired iPhone, iPad, and Android devices via PhoneOnPC (127.0.0.1:8772): live screen reading, mobile QA inspection, clipboard sync, and saved Gesture Studio playback with physical-mouse pause.",
   "author": {
     "name": "Adar Anaki",

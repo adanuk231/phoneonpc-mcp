@@ -1,3 +1,13 @@
+<p align="left">
+  <a href="https://phoneonpc.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://phoneonpc.com/wordmark-dark.png" />
+      <source media="(prefers-color-scheme: light)" srcset="https://phoneonpc.com/wordmark-light.png" />
+      <img alt="PhoneOnPC" src="https://phoneonpc.com/wordmark-light.png" height="36" />
+    </picture>
+  </a>
+</p>
+
 # PhoneOnPC MCP - Give Claude a Real iPhone & Android on Windows (No Mac, No Xcode, No $99/mo Farm)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
